@@ -13,3 +13,14 @@
 
 
 
+## สมาชิกคนที่ 2
+
+### reverser.py
+ฟังก์ชัน `reverse_words(text)` ใช้กลับลำดับคำในข้อความ
+
+ตัวอย่าง:
+- `reverse_words("hello first year")` → `"year first hello"`
+- `reverse_words("a b")` → `"b a"`
+
+ผู้จัดทำ: นายยอดชาย สัมฤทธิ์
+รหัสนักศึกษา: 69114540374
